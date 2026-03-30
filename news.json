@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Breaking News",
+    "body": "Something big happened today",
+    "author": "John",
+    "category": "world",
+    "date": "2026-03-29T19:52:34.426Z"
+  },
+  {
+    "id": 2,
+    "title": "First Article",
+    "body": "This is my first news article",
+    "author": "Admin",
+    "category": "world",
+    "date": "2026-03-29T20:07:00.503Z"
+  }
+]
